@@ -1,48 +1,64 @@
-# JSON-Driven Personal Portfolio Website
+# 🌐 JSON-Driven Personal Portfolio Website
 
-A responsive, accessible, JSON-driven personal portfolio website created for **IT 110 – Final Project**. All portfolio content—personal profile, about details, skills, projects, education, contact information, and social links—is stored in `data/portfolio.json` and rendered dynamically into semantic HTML5 using vanilla JavaScript (`fetch()` + `response.json()`).
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![JSON](https://img.shields.io/badge/JSON-0F6B63?style=flat-square&logo=json&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
-## Author
+A responsive, accessible, JSON-driven personal portfolio website built for **IT 110 – Final Project**. All portfolio data is stored in `data/portfolio.json` and rendered dynamically into semantic HTML5 using vanilla JavaScript (`fetch()` and `response.json()`).
 
-- **Name:** Lacely Ann Cosep
-- **Course:** IT 110 – Final Project
-- **Section:** *(Add your section here)*
+---
 
-## Links
+## 👤 Author
 
-- **GitHub Profile:** https://github.com/lacelyAnn
-- **GitHub Repository:** https://github.com/lacelyAnn/cosep-lacelyann-portfolio *(update if you use a different repo name)*
-- **Live GitHub Pages Site:** https://lacelyann.github.io/cosep-lacelyann-portfolio/ *(update after enabling GitHub Pages)*
+| Field | Details |
+| :--- | :--- |
+| **Name** | Lacely Ann Cosep |
+| **Email** | [lacelyann15@gmail.com](mailto:lacelyann15@gmail.com) |
+| **Course** | IT 110 – Final Project |
+| **Section** | *(Add your section here)* |
 
-## Project Description
+## 🔗 Project Links
 
-This project demonstrates separating structured content (`data/portfolio.json`) from presentation (`index.html` and `css/style.css`) and dynamic client-side rendering (`js/script.js`). Adding a new project, skill category, education entry, or social link to `data/portfolio.json` updates the webpage automatically after a refresh with zero changes to the HTML template or JavaScript rendering logic.
+- **GitHub Profile:** [github.com/lacelyAnn](https://github.com/lacelyAnn)
+- **Repository:** [github.com/lacelyAnn/Cosep_LacelyAnn](https://github.com/lacelyAnn/Cosep_LacelyAnn)
+- **Live Site (GitHub Pages):** [lacelyann.github.io/Cosep_LacelyAnn/](https://lacelyann.github.io/Cosep_LacelyAnn/)
 
-## Technologies Used
+---
 
-- **HTML5** — Semantic elements (`header`, `nav`, `main`, `section`, `article`, `aside`, `figure`, `footer`) and accessibility landmarks
-- **CSS3** — Custom properties, Flexbox, CSS Grid, responsive `@media` breakpoints, light/dark themes, and visible keyboard focus states
-- **Vanilla JavaScript (ES6+)** — `fetch()`, `response.json()`, `try/catch` error handling, safe DOM creation, and interactive UI controls
-- **Static JSON** — Structured data source in `data/portfolio.json`
-- **GitHub Pages** — Static hosting using repository-relative paths
+## 📄 Overview
 
-## Key Features
+This website separates structured content (`data/portfolio.json`) from markup (`index.html`), styling (`css/style.css`), and rendering logic (`js/script.js`). Adding a new project, skill item, education record, or social link to `data/portfolio.json` updates the page automatically upon refresh without modifying any HTML or JavaScript code.
 
-### Data-Driven Architecture
-- Loads portfolio content asynchronously from `data/portfolio.json` via `fetch()`
-- Validates HTTP status (`response.ok`) and JSON structure with `try/catch`
-- Displays a visible **loading spinner state** while retrieving data and a clear **error panel with Retry button** if loading fails
-- Dynamically renders `skills`, `projects`, `education`, `socialLinks`, and `about.interests` arrays so new entries appear automatically without modifying code
+## 🛠️ Technologies
+
+| Technology | Role in the Project |
+| :--- | :--- |
+| **HTML5** | Semantic structure (`header`, `nav`, `main`, `section`, `article`, `aside`, `figure`, `footer`) and accessibility landmarks |
+| **CSS3** | Custom properties, Flexbox, CSS Grid, responsive `@media` breakpoints, light/dark themes, and `:focus-visible` states |
+| **Vanilla JavaScript** | Asynchronous `fetch()`, `response.json()`, `try/catch` error handling, safe DOM creation, and interactive features |
+| **Static JSON** | Centralized, structured data source located in `data/portfolio.json` |
+| **GitHub Pages** | Public static hosting using repository-relative asset paths |
+
+## ✨ Features
+
+### Data-Driven Rendering
+- Fetches `data/portfolio.json` asynchronously via `fetch()` and validates `response.ok` before parsing
+- Displays a visible **loading spinner** while retrieving data and a clear **error panel with a Retry button** if loading fails
+- Dynamically renders `skills`, `projects`, `education`, `socialLinks`, and `about.interests` arrays
 
 ### Interactive JavaScript Features
-1. **Dark / Light Mode Toggle** — Persists preference in `localStorage` and respects system color-scheme settings
-2. **Responsive Mobile Navigation Menu** — Accessible toggle button with `aria-expanded`, auto-close on navigation, and `Escape` key support
-3. **Dynamic Project Technology Filter** — Automatically builds filter pills from project `technologies` arrays in `portfolio.json`
-4. **Live Project Search** — Filters projects in real time by title, description, type, or technology with match count feedback and a reset button
-5. **Active Section Scrollspy** — Highlights the currently visible section in the navigation bar using `IntersectionObserver`
-6. **Smooth Back-to-Top Button & Copy Email Action** — Quick navigation back to top and one-click email copying with accessible status feedback
+1. **Dark / Light Theme Toggle** — Persists theme preference in `localStorage` and respects system settings
+2. **Mobile Navigation Menu** — Accessible toggle button (`aria-expanded`) with auto-close and `Escape` key support
+3. **Dynamic Technology Filter** — Automatically builds filter pills from the `technologies` array in `portfolio.json`
+4. **Live Project Search** — Filters projects in real time by title, description, or technology with match counts and a reset action
+5. **Active Section Scrollspy** — Highlights the current section in the navigation bar via `IntersectionObserver`
+6. **Back-to-Top & Copy Email** — Smooth scroll back to top and one-click email copying with accessible status feedback
 
-## Folder Structure
+---
+
+## 📁 Folder Structure
 
 ```text
 Cosep_LacelyAnn/
@@ -61,31 +77,31 @@ Cosep_LacelyAnn/
     └── project3.jpg
 ```
 
-> **Submission Reminder:** Rename the root project folder to `Cosep_LacelyAnn_<Section>` before final submission as required in Section 10 of the handout.
+> **Note:** Rename the submitted folder copy to `Cosep_LacelyAnn_<Section>` before final submission.
 
-## Running Locally & Testing the JSON Data-Driven Test
+## 💻 Running Locally
 
-Because browsers restrict `fetch()` on `file://` URLs, run the site through a local static server:
+Browsers block `fetch()` on `file://` URLs, so preview the site using a local static server:
 
 ```bash
-# Option 1: Using Python
+# Option 1: Node.js (no installation into project folder)
+npx serve .
+
+# Option 2: Python
 python -m http.server 8000
 
-# Option 2: Using VS Code Live Server extension
+# Option 3: VS Code Live Server
 # Right-click index.html -> Open with Live Server
 ```
 
-Then open `http://localhost:8000` in your browser.
-
-### Verifying Dynamic Rendering (Final Data-Driven Test)
+### Final Data-Driven Test
 1. Open `data/portfolio.json`.
-2. Add a new project object inside the `"projects"` array with `"title"`, `"description"`, `"image"`, `"technologies"`, and `"link"`.
-3. Save the file and refresh the browser.
-4. Confirm the new project card and any new technology filter pills appear automatically without editing `index.html` or `js/script.js`.
+2. Add a new project object inside `"projects"` with `title`, `description`, `image`, `technologies`, and `link`.
+3. Save the file and refresh the browser — the new project card and technology filter pill appear automatically.
 
-## Deployment (GitHub Pages)
+## 🚀 Deployment
 
-1. Push all project files to a public GitHub repository with `index.html` at the repository root.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, choose branch `main` and folder `/(root)`, then click **Save**.
-4. Open the published URL (`https://<your-username>.github.io/<repository-name>/`) and capture desktop and mobile screenshots for submission.
+1. Push all files to the public repository with `index.html` at the root.
+2. Open **Settings → Pages** in GitHub.
+3. Under **Build and deployment**, select **Deploy from a branch** → branch **`main`** → folder **`/(root)`** → **Save**.
+4. Verify the live site at [https://lacelyann.github.io/Cosep_LacelyAnn/](https://lacelyann.github.io/Cosep_LacelyAnn/) and capture desktop and mobile screenshots for submission.
