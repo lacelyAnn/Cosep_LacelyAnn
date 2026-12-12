@@ -1,0 +1,151 @@
+{
+  "personalInfo": {
+    "fullName": "Lacely Ann Cosep",
+    "brandName": "Lacely Ann",
+    "role": "BS Information Technology Student & Aspiring Front-End Developer",
+    "tagline": "Building accessible, responsive, and data-driven web experiences with clean HTML5, CSS3, and vanilla JavaScript.",
+    "location": "Philippines",
+    "email": "lacelyann15@gmail.com",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Illustrated portrait of Lacely Ann Cosep smiling with a laptop",
+    "availability": "Open to academic collaborations & web development internships",
+    "ctaPrimary": {
+      "label": "View My Projects",
+      "href": "#projects"
+    },
+    "ctaSecondary": {
+      "label": "Contact Me",
+      "href": "#contact"
+    },
+    "about": {
+      "introduction": "Hello! I am Lacely Ann Cosep, an Information Technology student passionate about crafting clear, user-friendly websites that combine thoughtful visual design with structured code.",
+      "background": "Through my IT coursework, I have built a strong foundation in semantic HTML5, modern CSS layout systems, and vanilla JavaScript. I enjoy translating structured data like JSON into dynamic, maintainable interfaces without relying on heavy frameworks.",
+      "interests": [
+        "Front-End Web Development",
+        "Responsive UI & Visual Design",
+        "Web Accessibility & Semantic HTML",
+        "Data-Driven Applications with JSON",
+        "Version Control & GitHub Workflows"
+      ],
+      "goals": "My goal is to grow into a dependable front-end developer who builds fast, accessible, and purposeful digital tools for schools, local organizations, and everyday users."
+    },
+    "copyrightHolder": "Lacely Ann Cosep",
+    "footerNote": "JSON-Driven Personal Portfolio Website built with HTML5, CSS3, and Vanilla JavaScript."
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "label": "GitHub Profile",
+      "handle": "@lacelyAnn",
+      "url": "https://github.com/lacelyAnn"
+    },
+    {
+      "platform": "LinkedIn",
+      "label": "LinkedIn Profile",
+      "handle": "in/lacelyanncosep",
+      "url": "https://www.linkedin.com/in/lacelyanncosep"
+    },
+    {
+      "platform": "CodePen",
+      "label": "CodePen Demos",
+      "handle": "@lacelyanncosep",
+      "url": "https://codepen.io/lacelyanncosep"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Front-End Web Technologies",
+      "description": "Core web standards used to build semantic, responsive, and interactive pages.",
+      "items": [
+        "Semantic HTML5 Markup",
+        "CSS3 Flexbox & CSS Grid",
+        "Responsive Media Queries",
+        "Vanilla JavaScript (ES6+)",
+        "DOM Manipulation & Events"
+      ]
+    },
+    {
+      "category": "Data & Developer Tools",
+      "description": "Structured data handling, version control, and static site deployment.",
+      "items": [
+        "JSON Data Modeling",
+        "Fetch API & Async/Await",
+        "Git & GitHub Workflows",
+        "GitHub Pages Deployment",
+        "Browser DevTools Debugging"
+      ]
+    },
+    {
+      "category": "Design & Accessibility",
+      "description": "User-centered layout decisions and inclusive web practices.",
+      "items": [
+        "Wireframing & Layout Hierarchy",
+        "Color Contrast & Typography",
+        "Keyboard Navigation & Focus States",
+        "Technical Documentation (README)",
+        "Collaborative Problem Solving"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "StudyFlow — Student Task & Study Planner",
+      "type": "Class Prototype",
+      "year": "2026",
+      "description": "An interactive academic planner prototype designed to help college students organize weekly assignments, track study progress, and filter tasks by subject and completion status using local browser storage.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Interface mockup of StudyFlow Student Task and Study Planner showing task cards and weekly progress",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "LocalStorage"
+      ],
+      "link": "https://github.com/lacelyAnn"
+    },
+    {
+      "title": "CampusHub — Event & Organization Directory",
+      "type": "Class Exercise",
+      "year": "2026",
+      "description": "A JSON-driven campus directory exercise that dynamically renders student organizations and upcoming school activities into a responsive CSS Grid with category filtering and live keyword search.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Interface mockup of CampusHub directory displaying student event cards and search filters",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": "https://github.com/lacelyAnn"
+    },
+    {
+      "title": "PesoWise — Student Allowance & Budget Tracker",
+      "type": "Web Prototype",
+      "year": "2026",
+      "description": "A clean personal budgeting prototype for students to log daily school expenses, inspect spending categories at a glance, and calculate remaining weekly allowance through vanilla JavaScript array methods.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Interface mockup of PesoWise allowance tracker displaying summary cards and spending breakdown",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "CSS Grid"
+      ],
+      "link": "https://github.com/lacelyAnn"
+    }
+  ],
+  "education": [
+    {
+      "institution": "College of Information Technology & Computing",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "dates": "2024 – Present",
+      "description": "Focused on web systems and technologies (IT 110), front-end development, structured data representation, database fundamentals, and human-computer interaction."
+    },
+    {
+      "institution": "Senior High School — Technical-Vocational-Livelihood Track",
+      "program": "Information and Communications Technology (ICT) Strand",
+      "dates": "2022 – 2024",
+      "description": "Completed foundational coursework in computer systems, introductory web design, digital productivity tools, and collaborative project presentations."
+    }
+  ]
+}

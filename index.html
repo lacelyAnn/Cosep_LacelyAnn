@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JSON-driven personal portfolio website built with HTML5, CSS3, and vanilla JavaScript.">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="site-brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text" id="brand-name"></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-pressed="false"
+          aria-label="Switch to dark mode"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☽</span>
+          <span class="theme-label">Dark</span>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Loading State -->
+    <section id="loading-state" class="status-panel container" role="status" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <h1 class="status-title">Loading portfolio</h1>
+      <p class="status-message">Fetching content from <code>data/portfolio.json</code>&hellip;</p>
+    </section>
+
+    <!-- Error State -->
+    <section id="error-state" class="status-panel status-error container" role="alert" hidden>
+      <h1 class="status-title">Unable to load portfolio data</h1>
+      <p class="status-message" id="error-details"></p>
+      <p class="status-hint">
+        Make sure <code>data/portfolio.json</code> exists, contains valid JSON, and the site is opened via a local server or GitHub Pages.
+      </p>
+      <button type="button" id="retry-btn" class="btn btn-primary">Retry Loading</button>
+    </section>
+
+    <!-- Dynamically Populated Portfolio Sections -->
+    <div id="portfolio-content" hidden>
+      <section id="home" class="hero-section" aria-labelledby="hero-name">
+        <div class="container hero-grid" id="hero-container"></div>
+      </section>
+
+      <section id="about" class="content-section section-tinted" aria-labelledby="about-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-eyebrow">Introduction</p>
+            <h2 id="about-heading" class="section-title">About Me</h2>
+          </header>
+          <div class="about-grid" id="about-container"></div>
+        </div>
+      </section>
+
+      <section id="skills" class="content-section" aria-labelledby="skills-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-eyebrow">Capabilities</p>
+            <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+          </header>
+          <div class="skills-grid" id="skills-container"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section section-tinted" aria-labelledby="projects-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 id="projects-heading" class="section-title">Projects</h2>
+          </header>
+
+          <div class="projects-toolbar" aria-label="Filter and search projects">
+            <div class="search-field">
+              <label for="project-search" class="sr-only">Search projects</label>
+              <input
+                type="search"
+                id="project-search"
+                class="search-input"
+                placeholder="Search projects by title, topic, or technology..."
+                autocomplete="off"
+              >
+            </div>
+            <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by technology"></div>
+          </div>
+
+          <p class="results-meta" id="projects-count" aria-live="polite"></p>
+          <div class="projects-grid" id="projects-container"></div>
+        </div>
+      </section>
+
+      <section id="education" class="content-section" aria-labelledby="education-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-eyebrow">Academic Background</p>
+            <h2 id="education-heading" class="section-title">Education</h2>
+          </header>
+          <div class="education-list" id="education-container"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="content-section section-tinted" aria-labelledby="contact-heading">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-eyebrow">Get in Touch</p>
+            <h2 id="contact-heading" class="section-title">Contact</h2>
+          </header>
+          <div class="contact-grid" id="contact-container"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-inner" id="footer-container"></div>
+  </footer>
+
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+    hidden
+  >
+    <span aria-hidden="true">&uarr;</span>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
